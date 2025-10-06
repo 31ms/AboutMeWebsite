@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propsik | Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(to bottom, #0f172a, #1e293b, #0f172a);
+      color: #f1f5f9;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      background: rgba(15, 23, 42, 0.9);
+      border-bottom: 1px solid #334155;
+      padding: 15px 40px;
+    }
+
+    .profile-section {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .profile-pic {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      border: 2px solid #334155;
+      object-fit: cover;
+    }
+
+    .profile-section h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      gap: 25px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #f1f5f9;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #93c5fd;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      border-left: 4px solid #93c5fd;
+      padding-left: 10px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      background: #1e293b;
+      margin: 10px 0;
+      padding: 12px 15px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    li a {
+      color: white;
+      text-decoration: none;
+    }
+
+    li a:hover {
+      text-decoration: underline;
+    }
+
+    i {
+      color: #93c5fd;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .project-card h3 {
+      margin-top: 0;
+      color: #93c5fd;
+    }
+
+    .project-card p {
+      color: #cbd5e1;
+    }
+
+    .project-card a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .project-card a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="profile-section">
+      <img src="resources/pfp.png" alt="Profile Picture" class="profile-pic" />
+      <h1>Propsik</h1>
+      <div></div>
+    </div>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Socials</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I'm Propsik, a developer from Poland, that works on his own projects for fun! I like to create Minecraft plugins and work on backend development.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <ul>
+        <li>💻 Java, JavaScript, C#, Python</li>
+        <li>⚙️ Minecraft Plugin Development</li>
+        <li>🧠 Problem Solving & Game Design</li>
+        <li>🔧 Backend Development</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>❤️ Lifesteal SMP Plugin</h3>
+          <p>Custom Minecraft plugin that lets you steal hearts from other players upon killing them - inspired by Lifesteal SMP.</p>
+          <a href="https://github.com/31ms/LifestealSMP" target="_blank">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>My Socials</h2>
+      <ul>
+        <li><i class="fas fa-envelope"></i>Email: <a href="mailto:Propsik777@gmail.com">Propsik777@gmail.com</a></li>
+        <li><i class="fab fa-github"></i>GitHub: <a href="https://github.com/31ms" target="_blank">https://github.com/31ms</a></li>
+        <li><i class="fab fa-discord"></i>Discord: 31ms</li>
+        <li><i class="fab fa-twitch"></i>Twitch: <a href="https://www.twitch.tv/propsik777" target="_blank">https://twitch.tv/propsik777</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
